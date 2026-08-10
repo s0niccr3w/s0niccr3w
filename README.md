@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Sameer, an Electronics and Communication Engineering student at IIIT Delhi.
+I'm Sameer, an Electronics and Communication Engineering student at IIIT Delhi
 
 I recently worked as a Computer Vision Engineer at Enord, building detection and tracking pipelines for autonomous interceptor drones. Before that, I worked with 8OL Robotics on UAV flight-controller firmware, prototyping, and hardware–software integration.
 
@@ -10,13 +10,11 @@ I’m currently exploring deep learning, computer vision, robotics, and autonomo
 
 ## Tools & Tech
 
-- Python, C, C++, Linux, Git
+- Python, C, C++, Linux, Git, MATLAB
 - Deep Learning, Computer Vision, YOLO, OpenCV, Object Detection, Object Tracking
 - ChatGPT, Claude, Gemini, Perplexity, GitHub Copilot
 - ROS, SLAM, TurtleBot, Autonomous Navigation
 - ArduPilot, PX4, Mission Planner, UAV Systems
-- MATLAB, Simulink, LQR, Control & Estimation Theory
-
 ---
 
 ## A Bit About Me
